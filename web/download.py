@@ -36,8 +36,8 @@ from imgCIF_creator.helpers import (
 from imgCIF_creator.cache_dir import DownloadsCache
 
 ARCHIVE_EXTS = {'ZIP': '.zip', 'TGZ': '.tar.gz', 'TBZ': '.tar.bz2', 'TXZ': '.tar.xz'}
-SIZE_LIMIT = 5 * (1024 ** 3)
-CACHE_SIZE_BEFORE = 14 * (1024 ** 3)  # Size limit applied before downloading
+SIZE_LIMIT = 10 * (1024 ** 3)
+CACHE_SIZE_BEFORE = 100 * (1024 ** 3)  # Size limit applied before downloading
 
 logging.basicConfig(level=logging.INFO)
 
