@@ -559,7 +559,7 @@ _diffrn_detector.diffrn_id DIFFRN
     outf.write(cif_loop(
         "_array_structure_list",
         ["array_id", "axis_set_id", "direction", "index", "precedence", "dimension"],
-        [(1, i, "increasing", v['prec'], v['prec'], v['num_pix'])
+        [("IMAGE", i, "increasing", v['prec'], v['prec'], v['num_pix'])
          for i, v in enumerate(s_axes.values(), start=1)]
     ))
 
@@ -770,7 +770,7 @@ _diffrn_data_frame.id
 _diffrn_data_frame.detector_element_id
 _diffrn_data_frame.array_id
 _diffrn_data_frame.binary_id
-FRAME{frame_no+1} ELEMENT1 1 1
+FRAME{frame_no+1} ELEMENT1 IMAGE 1
 
 """)
 
